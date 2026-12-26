@@ -1,9 +1,9 @@
 const pillars = [
   {
     number: "01",
-    title: "Frontend Development",
+    title: "Frontend Engineering",
     description:
-      "Building responsive interfaces with React, JavaScript, and modern CSS.",
+      "Building responsive, clean interfaces with React, Vite, JavaScript, and modern CSS3.",
     icon: (
       <svg
         width="20"
@@ -22,8 +22,9 @@ const pillars = [
   },
   {
     number: "02",
-    title: "Backend Development",
-    description: "Working with Node.js, Express, REST APIs, and databases.",
+    title: "Backend & Security",
+    description:
+      "Designing Node.js and Express APIs with MongoDB indexing, JWT + bcrypt auth, SSE streaming, and rate limiting.",
     icon: (
       <svg
         width="20"
@@ -43,9 +44,9 @@ const pillars = [
   },
   {
     number: "03",
-    title: "Building & Learning",
+    title: "Shipping & Problem Solving",
     description:
-      "Turning concepts into projects while continuously improving my skills.",
+      "Deploying end-to-end apps on Vercel and Render while practicing C++ DSA and expanding into TypeScript, PostgreSQL, and Next.js.",
     icon: (
       <svg
         width="20"
@@ -81,18 +82,20 @@ const About = () => {
           <div className="glass-card about-story reveal">
             <div>
               <p>
-                I&apos;m <strong>Amit</strong>, an aspiring full-stack developer
-                passionate about building modern, responsive, and user-friendly
-                web applications. I enjoy creating clean interfaces and turning
-                ideas into practical digital experiences.
+                I&apos;m <strong>Amit Sharma</strong>, a final-year{" "}
+                <strong>BCA student (&apos;27)</strong> and full-stack developer
+                focused on building reliable, responsive web applications. I
+                enjoy pairing clean frontend interfaces with secure,
+                well-structured backend systems.
               </p>
 
               <p>
-                Currently, I&apos;m strengthening my skills in the{" "}
-                <strong>MERN stack</strong> through hands-on projects, exploring
-                new technologies, and solving real-world problems. My goal is to
-                build applications that are not just visually appealing, but
-                also reliable and easy to use.
+                My core stack is <strong>MERN + Gemini AI</strong>—recently
+                shipping <strong>Taliro AI</strong> with real-time SSE
+                streaming, JWT auth, and per-user data isolation. Alongside
+                full-stack projects, I practice DSA in C++ and am expanding into{" "}
+                <strong>TypeScript, PostgreSQL, and Next.js</strong> ahead of
+                graduation.
               </p>
 
               <a
@@ -106,16 +109,16 @@ const About = () => {
 
             <div className="about-metrics">
               <div className="metric-item">
-                <strong>03+</strong>
+                <strong>04</strong>
                 <span>Live Deployed Apps</span>
               </div>
               <div className="metric-item">
-                <strong>MERN</strong>
-                <span>Primary Stack</span>
+                <strong>MERN + AI</strong>
+                <span>Core Stack</span>
               </div>
               <div className="metric-item">
-                <strong>100%</strong>
-                <span>Responsive Craft</span>
+                <strong>BCA &apos;27</strong>
+                <span>Graduating Class</span>
               </div>
             </div>
           </div>

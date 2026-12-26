@@ -1,7 +1,14 @@
 const skillGroups = [
   {
     title: "Frontend Development",
-    skills: ["HTML5", "CSS3", "JavaScript", "React", "Responsive Design"],
+    skills: [
+      "HTML5",
+      "CSS3",
+      "JavaScript (ES6+)",
+      "React",
+      "React Router",
+      "Responsive Design",
+    ],
     icon: (
       <svg
         width="18"
@@ -18,8 +25,17 @@ const skillGroups = [
     ),
   },
   {
-    title: "Backend Development",
-    skills: ["Node.js", "Express.js", "REST APIs"],
+    title: "Backend & Security",
+    skills: [
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "SSE Streaming",
+      "JWT",
+      "bcryptjs",
+      "Helmet",
+      "Rate Limiting",
+    ],
     icon: (
       <svg
         width="18"
@@ -38,8 +54,14 @@ const skillGroups = [
     ),
   },
   {
-    title: "Database",
-    skills: ["MongoDB"],
+    title: "Database & AI",
+    skills: [
+      "MongoDB",
+      "Mongoose",
+      "MongoDB Atlas",
+      "Compound Indexing",
+      "Gemini SDK",
+    ],
     icon: (
       <svg
         width="18"
@@ -58,8 +80,16 @@ const skillGroups = [
     ),
   },
   {
-    title: "Tools & Workflow",
-    skills: ["Git", "GitHub", "VS Code", "Vite", "Postman"],
+    title: "Languages & Workflow",
+    skills: [
+      "C++ (DSA)",
+      "Git",
+      "GitHub",
+      "Vite",
+      "Postman",
+      "Vercel",
+      "Render",
+    ],
     icon: (
       <svg
         width="18"
@@ -77,6 +107,8 @@ const skillGroups = [
   },
 ];
 
+const exploringSkills = ["TypeScript", "PostgreSQL", "SQL", "Next.js"];
+
 function Skills() {
   return (
     <section id="skills" className="section skills-section">
@@ -90,8 +122,8 @@ function Skills() {
             My Technical <span className="gradient-text">Toolkit.</span>
           </h2>
           <p className="section-description">
-            The technologies and tools I&apos;m learning and using to build
-            modern, responsive web applications.
+            The core technologies and tools I use to architect, secure, and
+            deploy full-stack web applications.
           </p>
         </div>
 
@@ -116,6 +148,17 @@ function Skills() {
               </div>
             </article>
           ))}
+        </div>
+
+        <div className="skills-next reveal">
+          <span className="skills-next-label">Currently Exploring</span>
+          <div className="skills-next-tags">
+            {exploringSkills.map((skill) => (
+              <span className="skill-tag skill-tag--next" key={skill}>
+                {skill}
+              </span>
+            ))}
+          </div>
         </div>
       </div>
     </section>

@@ -1,32 +1,59 @@
-const flagshipProject = {
-  number: "01",
-  category: "Flagship · Full-Stack MERN + AI",
-  title: "Expense Tracker (MERN)",
-  description:
-    "A full-stack expense management application built with the MERN stack. Allows users to securely manage their expenses, track spending activity, view analytics, and interact with an integrated AI assistant.",
-  technologies: [
-    "React",
-    "Node.js",
-    "Express.js",
-    "MongoDB",
-    "Mongoose",
-    "JWT",
-    "Gemini API",
-    "JavaScript",
-    "CSS3",
-  ],
-  github: "https://github.com/amitsharma597/mern-expense-tracker",
-  demo: "https://mern-expense-tracker-kappa.vercel.app/",
-};
+const featuredProjects = [
+  {
+    number: "01",
+    variant: "taliro",
+    category: "Flagship · Full-Stack MERN + AI",
+    title: "Taliro AI",
+    description:
+      "A production full-stack AI chat platform powered by the Google Gemini SDK (@google/genai). Features real-time SSE token streaming over POST, mid-stream abort that preserves partial replies, JWT + bcrypt authentication with strict per-user data isolation, smart auto-generated titles, inline rename, voice input/TTS, and tiered rate limiting.",
+    technologies: [
+      "React",
+      "Vite",
+      "Node.js",
+      "Express 5",
+      "MongoDB",
+      "Mongoose",
+      "SSE Streaming",
+      "JWT",
+      "bcryptjs",
+      "Gemini SDK",
+    ],
+    github: "https://github.com/amitsharma597/taliro-ai",
+    demo: "https://taliro-ai.vercel.app/",
+    note: "Free-tier Render backend may take ~30–60s to wake on first request. Any test email works for signup.",
+  },
+  {
+    number: "02",
+    variant: "expense",
+    category: "Featured · Full-Stack MERN + AI",
+    title: "Expense Tracker (MERN)",
+    description:
+      "A full-stack personal expense management application built with the MERN stack. Lets users securely register and log in with JWT authentication, perform full CRUD operations on expenses, review spending analytics, and chat with an integrated Gemini-powered AI assistant.",
+    technologies: [
+      "React",
+      "React Router",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Mongoose",
+      "JWT",
+      "Gemini API",
+      "CSS3",
+    ],
+    github: "https://github.com/amitsharma597/mern-expense-tracker",
+    demo: "https://mern-expense-tracker-kappa.vercel.app/",
+    note: "Free-tier Render backend may take ~30–60s to wake on first request.",
+  },
+];
 
 const secondaryProjects = [
   {
-    number: "02",
+    number: "03",
     category: "React + OMDb API",
     type: "movies",
     title: "Movie Search App",
     description:
-      "A modern movie search application built with React and powered by the OMDb API. Search for movies and TV shows, explore detailed information, and save favorite movies with a clean, responsive UI.",
+      "A modern movie search application built with React and powered by the OMDb API. Search for movies and TV shows, explore detailed information, and save favorites with a clean, responsive UI.",
     technologies: [
       "React",
       "JavaScript",
@@ -39,17 +66,117 @@ const secondaryProjects = [
     demo: "https://movie-search-app-psi-ochre.vercel.app/",
   },
   {
-    number: "03",
+    number: "04",
     category: "Frontend · Local Storage",
     type: "todo",
     title: "Todo App (DailyFlow)",
     description:
-      "A task management application with task creation, deletion, completion tracking, a theme toggle, and Local Storage persistence.",
+      "A task management application with task creation, deletion, completion tracking, a light/dark theme toggle, and Local Storage persistence.",
     technologies: ["HTML5", "CSS3", "JavaScript", "Local Storage"],
     github: "https://github.com/amitsharma597/DailyFlow",
     demo: "https://dailyflow100.netlify.app/",
   },
 ];
+
+function TaliroMockup() {
+  return (
+    <div className="project-preview project-preview--taliro" aria-hidden="true">
+      <div className="preview-bar">
+        <div className="preview-dots">
+          <i />
+          <i />
+          <i />
+        </div>
+        <span>POST /api/chat/stream · SSE</span>
+      </div>
+
+      <div className="mock-chat-shell">
+        <div className="mock-chat-sidebar">
+          <div className="mock-chat-brand">
+            <span className="mock-chat-dot" />
+            Taliro AI
+          </div>
+          <div className="mock-chat-item active">SSE Bearer Auth</div>
+          <div className="mock-chat-item">MongoDB Indexes</div>
+          <div className="mock-chat-item">Express Limiter</div>
+        </div>
+
+        <div className="mock-chat-main">
+          <div className="mock-msg mock-msg--user">
+            Why use fetch() instead of EventSource for SSE?
+          </div>
+
+          <div className="mock-msg mock-msg--ai">
+            <span className="mock-msg-tag">Taliro · gemini-3.8-flash</span>
+            <p>
+              <code>fetch()</code> supports POST JSON bodies and{" "}
+              <code>Authorization: Bearer</code> headers, while{" "}
+              <code>AbortController</code> preserves partial replies on stop.
+              <span className="mock-stream-cursor" />
+            </p>
+          </div>
+
+          <div className="mock-chat-footer">
+            <span className="mock-stream-pill">
+              <span className="live-dot" />
+              Streaming
+            </span>
+            <span>Auto-title · JWT Isolated</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function ExpenseMockup() {
+  return (
+    <div className="project-preview" aria-hidden="true">
+      <div className="preview-bar">
+        <div className="preview-dots">
+          <i />
+          <i />
+          <i />
+        </div>
+        <span>expense-tracker · analytics</span>
+      </div>
+
+      <div className="mock-finance">
+        <div className="mock-stat-row">
+          <div className="mock-stat">
+            <span>AUTH</span>
+            <strong>JWT Secured</strong>
+          </div>
+          <div className="mock-stat">
+            <span>ANALYTICS</span>
+            <strong>Live Views</strong>
+          </div>
+          <div className="mock-stat">
+            <span>DATABASE</span>
+            <strong>MongoDB</strong>
+          </div>
+        </div>
+
+        <div className="mock-chart-bars">
+          <span style={{ height: "45%" }} />
+          <span style={{ height: "72%" }} />
+          <span style={{ height: "54%" }} />
+          <span style={{ height: "90%" }} />
+          <span style={{ height: "64%" }} />
+          <span style={{ height: "82%" }} />
+          <span style={{ height: "48%" }} />
+        </div>
+
+        <div className="mock-ai-pill">
+          <span>✦</span>
+          <span>
+            Gemini AI Assistant: &quot;Top category this month...&quot;
+          </span>
+        </div>
+      </div>
+    </div>
+  );
+}
 
 function Project() {
   return (
@@ -65,8 +192,8 @@ function Project() {
               Featured <span className="serif-italic">Projects.</span>
             </h2>
             <p className="section-description">
-              A selection of projects I&apos;ve built while learning and
-              improving my development skills.
+              Production-deployed full-stack AI apps and responsive frontend
+              builds engineered end-to-end.
             </p>
           </div>
 
@@ -81,96 +208,69 @@ function Project() {
         </div>
 
         <div className="projects-bento">
-          {/* Flagship Full-Width Project */}
-          <article className="glass-card project-card project-card--flagship reveal">
-            <div>
-              <div className="project-meta">
-                <span className="project-num">{flagshipProject.number}</span>
-                <span className="project-badge">
-                  {flagshipProject.category}
-                </span>
-              </div>
-
-              <h3>{flagshipProject.title}</h3>
-              <p className="project-description">
-                {flagshipProject.description}
-              </p>
-
-              <div className="project-tech">
-                {flagshipProject.technologies.map((tech) => (
-                  <span key={tech}>{tech}</span>
-                ))}
-              </div>
-
-              <div className="project-links">
-                <a
-                  href={flagshipProject.demo}
-                  target="_blank"
-                  rel="noreferrer noopener"
-                  className="project-link project-link--demo"
-                >
-                  <span className="live-dot" />
-                  Live Demo ↗
-                </a>
-                <a
-                  href={flagshipProject.github}
-                  target="_blank"
-                  rel="noreferrer noopener"
-                  className="project-link"
-                >
-                  GitHub Repo ↗
-                </a>
-              </div>
-            </div>
-
-            {/* Bespoke Finance + AI Dashboard Mockup */}
-            <div className="project-preview" aria-hidden="true">
-              <div className="preview-bar">
-                <div className="preview-dots">
-                  <i />
-                  <i />
-                  <i />
-                </div>
-                <span>expense-tracker · analytics</span>
-              </div>
-
-              <div className="mock-finance">
-                <div className="mock-stat-row">
-                  <div className="mock-stat">
-                    <span>AUTH</span>
-                    <strong>JWT Secured</strong>
-                  </div>
-                  <div className="mock-stat">
-                    <span>ANALYTICS</span>
-                    <strong>Live Charts</strong>
-                  </div>
-                  <div className="mock-stat">
-                    <span>DATABASE</span>
-                    <strong>MongoDB</strong>
-                  </div>
-                </div>
-
-                <div className="mock-chart-bars">
-                  <span style={{ height: "45%" }} />
-                  <span style={{ height: "72%" }} />
-                  <span style={{ height: "54%" }} />
-                  <span style={{ height: "90%" }} />
-                  <span style={{ height: "64%" }} />
-                  <span style={{ height: "82%" }} />
-                  <span style={{ height: "48%" }} />
-                </div>
-
-                <div className="mock-ai-pill">
-                  <span>✦</span>
-                  <span>
-                    Gemini AI Assistant: &quot;Top category this month...&quot;
+          {/* Featured Full-Width Projects (both left text / right preview) */}
+          {featuredProjects.map((project) => (
+            <article
+              key={project.number}
+              className={`glass-card project-card project-card--flagship reveal ${
+                project.variant === "taliro" ? "project-card--taliro" : ""
+              }`}
+            >
+              <div className="project-copy">
+                <div className="project-meta">
+                  <span className="project-num">{project.number}</span>
+                  <span
+                    className={`project-badge ${
+                      project.variant === "taliro"
+                        ? "project-badge--violet"
+                        : ""
+                    }`}
+                  >
+                    {project.category}
                   </span>
                 </div>
-              </div>
-            </div>
-          </article>
 
-          {/* Secondary Bento Cards */}
+                <h3>{project.title}</h3>
+                <p className="project-description">{project.description}</p>
+
+                <div className="project-tech">
+                  {project.technologies.map((tech) => (
+                    <span key={tech}>{tech}</span>
+                  ))}
+                </div>
+
+                <div className="project-links">
+                  <a
+                    href={project.demo}
+                    target="_blank"
+                    rel="noreferrer noopener"
+                    className="project-link project-link--demo"
+                  >
+                    <span className="live-dot" />
+                    Live Demo ↗
+                  </a>
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noreferrer noopener"
+                    className="project-link"
+                  >
+                    GitHub Repo ↗
+                  </a>
+                </div>
+
+                {project.note && <p className="project-note">{project.note}</p>}
+              </div>
+
+              {project.variant === "taliro" ? (
+                <TaliroMockup />
+              ) : (
+                <ExpenseMockup />
+              )}
+            </article>
+          ))}
+
+          {/* Secondary Bento Cards (Movie Search + DailyFlow) */}
           {secondaryProjects.map((project) => (
             <article
               className="glass-card project-card reveal"

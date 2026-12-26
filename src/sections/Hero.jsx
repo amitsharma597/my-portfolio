@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
 
 const roles = [
-  "Aspiring Full Stack Developer",
-  "React Developer",
-  "MERN Stack Developer",
+  "Full-Stack MERN Developer",
+  "Backend & REST API Builder",
+  "React & JavaScript Developer",
 ];
 
 function Hero() {
@@ -63,10 +63,9 @@ function Hero() {
             </h2>
 
             <p className="hero-description">
-              Hi, I&apos;m <strong>Amit Sharma</strong>. I build responsive,
-              user-friendly web applications with modern technologies—turning
-              ideas into practical digital experiences through clean code and
-              thoughtful design.
+              Hi, I&apos;m <strong>Amit Sharma</strong>. I build full-stack web
+              applications with the MERN stack and Gemini AI—from real-time SSE
+              streaming and JWT-secured APIs to clean, responsive interfaces.
             </p>
 
             <div className="hero-actions">
@@ -119,7 +118,7 @@ function Hero() {
 
             <div className="floating-pill floating-pill--top">
               <span className="status-pulse" />
-              MERN Stack + Gemini AI
+              Taliro AI · Live SSE + JWT
             </div>
 
             <div className="terminal-card">
@@ -171,10 +170,10 @@ function Hero() {
                     <div className="code-line">
                       <span className="line-num">3</span>
                       <span>
-                        &nbsp;&nbsp;<span className="tok-prop">focus</span>
+                        &nbsp;&nbsp;<span className="tok-prop">education</span>
                         <span className="tok-punc">:</span>{" "}
                         <span className="tok-str">
-                          &quot;Full-Stack MERN&quot;
+                          &quot;BCA &apos;27&quot;
                         </span>
                         <span className="tok-punc">,</span>
                       </span>
@@ -182,16 +181,27 @@ function Hero() {
                     <div className="code-line">
                       <span className="line-num">4</span>
                       <span>
+                        &nbsp;&nbsp;<span className="tok-prop">focus</span>
+                        <span className="tok-punc">:</span>{" "}
+                        <span className="tok-str">
+                          &quot;Full-Stack MERN &amp; AI&quot;
+                        </span>
+                        <span className="tok-punc">,</span>
+                      </span>
+                    </div>
+                    <div className="code-line">
+                      <span className="line-num">5</span>
+                      <span>
                         &nbsp;&nbsp;<span className="tok-prop">craft</span>
                         <span className="tok-punc">: [</span>
-                        <span className="tok-str">&quot;Clean UI&quot;</span>
+                        <span className="tok-str">&quot;SSE&quot;</span>
                         <span className="tok-punc">,</span>{" "}
                         <span className="tok-str">&quot;REST APIs&quot;</span>
                         <span className="tok-punc">],</span>
                       </span>
                     </div>
                     <div className="code-line">
-                      <span className="line-num">5</span>
+                      <span className="line-num">6</span>
                       <span>
                         &nbsp;&nbsp;<span className="tok-prop">openToWork</span>
                         <span className="tok-punc">:</span>{" "}
@@ -200,17 +210,17 @@ function Hero() {
                       </span>
                     </div>
                     <div className="code-line">
-                      <span className="line-num">6</span>
+                      <span className="line-num">7</span>
                       <span>
                         &nbsp;&nbsp;<span className="tok-fn">ship</span>
                         <span className="tok-punc">: () =&gt;</span>{" "}
                         <span className="tok-str">
-                          &quot;ideas → reality&quot;
+                          &quot;ideas → production&quot;
                         </span>
                       </span>
                     </div>
                     <div className="code-line">
-                      <span className="line-num">7</span>
+                      <span className="line-num">8</span>
                       <span className="tok-punc">&#125;;</span>
                     </div>
                   </>
@@ -240,9 +250,11 @@ function Hero() {
                         &nbsp;&nbsp;
                         <span className="tok-prop">&quot;backend&quot;</span>
                         <span className="tok-punc">: [</span>
-                        <span className="tok-str">&quot;Node.js&quot;</span>
+                        <span className="tok-str">&quot;Node&quot;</span>
                         <span className="tok-punc">,</span>{" "}
                         <span className="tok-str">&quot;Express&quot;</span>
+                        <span className="tok-punc">,</span>{" "}
+                        <span className="tok-str">&quot;JWT&quot;</span>
                         <span className="tok-punc">],</span>
                       </span>
                     </div>
@@ -250,11 +262,11 @@ function Hero() {
                       <span className="line-num">4</span>
                       <span>
                         &nbsp;&nbsp;
-                        <span className="tok-prop">&quot;database&quot;</span>
+                        <span className="tok-prop">&quot;dataAndAI&quot;</span>
                         <span className="tok-punc">: [</span>
                         <span className="tok-str">&quot;MongoDB&quot;</span>
                         <span className="tok-punc">,</span>{" "}
-                        <span className="tok-str">&quot;Mongoose&quot;</span>
+                        <span className="tok-str">&quot;Gemini SDK&quot;</span>
                         <span className="tok-punc">],</span>
                       </span>
                     </div>
@@ -262,27 +274,39 @@ function Hero() {
                       <span className="line-num">5</span>
                       <span>
                         &nbsp;&nbsp;
-                        <span className="tok-prop">&quot;tools&quot;</span>
+                        <span className="tok-prop">&quot;dsa&quot;</span>
                         <span className="tok-punc">: [</span>
-                        <span className="tok-str">&quot;Git&quot;</span>
+                        <span className="tok-str">&quot;C++&quot;</span>
                         <span className="tok-punc">,</span>{" "}
-                        <span className="tok-str">&quot;Vite&quot;</span>
-                        <span className="tok-punc">,</span>{" "}
-                        <span className="tok-str">&quot;Postman&quot;</span>
-                        <span className="tok-punc">]</span>
+                        <span className="tok-str">&quot;LeetCode&quot;</span>
+                        <span className="tok-punc">],</span>
                       </span>
                     </div>
                     <div className="code-line">
                       <span className="line-num">6</span>
                       <span>
                         &nbsp;&nbsp;
-                        <span className="tok-cmt">
-                          // Always learning &amp; shipping
-                        </span>
+                        <span className="tok-prop">&quot;learning&quot;</span>
+                        <span className="tok-punc">: [</span>
+                        <span className="tok-str">&quot;TS&quot;</span>
+                        <span className="tok-punc">,</span>{" "}
+                        <span className="tok-str">&quot;PostgreSQL&quot;</span>
+                        <span className="tok-punc">,</span>{" "}
+                        <span className="tok-str">&quot;Next.js&quot;</span>
+                        <span className="tok-punc">]</span>
                       </span>
                     </div>
                     <div className="code-line">
                       <span className="line-num">7</span>
+                      <span>
+                        &nbsp;&nbsp;
+                        <span className="tok-cmt">
+                          // Shipping &amp; leveling up
+                        </span>
+                      </span>
+                    </div>
+                    <div className="code-line">
+                      <span className="line-num">8</span>
                       <span className="tok-punc">&#125;</span>
                     </div>
                   </>
@@ -292,14 +316,14 @@ function Hero() {
               <div className="terminal-footer">
                 <span className="terminal-badge-live">
                   <span className="live-dot" />
-                  ready to collaborate
+                  open to SWE / full-stack roles
                 </span>
                 <span>UTF-8 · MERN</span>
               </div>
             </div>
 
             <div className="floating-pill floating-pill--bottom">
-              <span>⚡</span> React · Node · MongoDB
+              <span>⚡</span> React · Node · MongoDB · C++
             </div>
           </div>
         </div>
